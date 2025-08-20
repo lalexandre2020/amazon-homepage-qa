@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AmazonAutomationSuite">
+    <test name="AmazonTests">
+        <classes>
+            <class name="tests.AutocompleteTest"/>
+            <class name="tests.NavigationMenuTest"/>
+            <class name="tests.PerformanceTest"/>
+        </classes>
+    </test>
+</suite>
